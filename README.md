@@ -31,4 +31,5 @@ Power BI
 
 ## Deliverables
 * Dashboard Screenshots
+* Power BI dashboard file
 
